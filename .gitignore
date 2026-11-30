@@ -1,0 +1,23 @@
+# Cache do Gradle
+.gradle/
+.kotlin/
+
+# Arquivos gerados durante a compilação
+**/build/
+*.class
+
+# Logs
+*.log
+
+# Configurações locais de IDE
+.idea/
+.vscode/
+
+# Configurações locais
+local.properties
+.env
+.env.*
+
+# Certificados e chaves privadas
+*.jks
+*.keystore
