@@ -69,3 +69,7 @@ Antes de executar a aplicação, é necessário configurar o MySQL e criar o ban
 ## Objetivo
 
 Projeto acadêmico desenvolvido para praticar Java, programação orientada a objetos, interfaces gráficas, JDBC, persistência de dados e organização de código em camadas.
+
+
+## Capturas de tela
+![Tela principal do sistema](docs/Captura de tela interface (2).png)
