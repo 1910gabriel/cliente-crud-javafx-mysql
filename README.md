@@ -2,7 +2,7 @@ Cliente CRUD JavaFX MySQL
 
 Aplicação desktop para cadastro e gerenciamento de clientes, desenvolvida em Java com interface gráfica JavaFX e banco de dados MySQL.
 
-O projeto utiliza JDBC para comunicação com o banco de dados e organiza suas responsabilidades em camadas, seguindo uma estrutura baseada no padrão MVC e na camada DAO.
+O projeto utiliza JDBC para comunicação com o banco de dados e organiza suas responsabilidades em camadas, seguindo uma estrutura baseada no padrão MVC e na camada DAO para acesso aos dados.
 
 Tecnologias utilizadas
 
@@ -73,7 +73,7 @@ Instale o JDK 25 e o MySQL.
 
 Configure o banco de dados crud_cliente e a tabela Cliente.
 
-Configure as credenciais de acesso ao banco de dados.
+Configure as credenciais de acesso ao banco de dados por meio das variáveis de ambiente DB_URL, DB_USER e DB_PASSWORD.
 
 Abra um terminal na pasta raiz do projeto.
 
