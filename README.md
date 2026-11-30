@@ -72,4 +72,4 @@ Projeto acadêmico desenvolvido para praticar Java, programação orientada a ob
 
 
 ## Capturas de tela
-![Tela principal do sistema](docs/Captura de tela interface (2).png)
+![Tela principal do sistema](docs/tela-principal.png)
